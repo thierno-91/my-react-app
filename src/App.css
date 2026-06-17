@@ -4,25 +4,28 @@
   place-items: center;
   padding: 24px;
   background:
-    linear-gradient(135deg, rgba(59, 130, 246, 0.14), transparent 35%),
-    linear-gradient(315deg, rgba(16, 185, 129, 0.16), transparent 32%),
+    radial-gradient(circle at top left, rgba(37, 99, 235, 0.16), transparent 32%),
+    radial-gradient(circle at bottom right, rgba(20, 184, 166, 0.18), transparent 30%),
     #f8fafc;
-  box-sizing: border-box;
 }
 
-.hero-panel {
-  width: min(720px, 100%);
-  padding: 48px;
+.panel {
+  width: min(460px, 100%);
+  padding: 40px;
   border: 1px solid #dbe3ef;
   border-radius: 8px;
   background: #ffffff;
-  box-shadow: 0 20px 55px rgba(15, 23, 42, 0.12);
+  box-shadow: 0 22px 60px rgba(15, 23, 42, 0.12);
+}
+
+.dashboard {
+  width: min(680px, 100%);
   text-align: center;
 }
 
 .status {
   width: fit-content;
-  margin: 0 auto 18px;
+  margin: 0 0 18px;
   padding: 7px 12px;
   border-radius: 999px;
   background: #dcfce7;
@@ -31,21 +34,59 @@
   font-weight: 700;
 }
 
+.dashboard .status {
+  margin-inline: auto;
+}
+
 h1 {
   margin: 0;
   color: #0f172a;
-  font-size: 48px;
+  font-size: 42px;
   line-height: 1.05;
 }
 
 .intro {
-  max-width: 540px;
-  margin: 20px auto 32px;
+  margin: 16px 0 28px;
   color: #475569;
-  font-size: 18px;
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+.login-form {
+  display: grid;
+  gap: 12px;
+}
+
+label {
+  color: #1e293b;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+input {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 13px 14px;
+  color: #0f172a;
+  background: #ffffff;
+  font: inherit;
+}
+
+input:focus {
+  border-color: #2563eb;
+  outline: 3px solid rgba(37, 99, 235, 0.16);
+}
+
+.error {
+  margin: 4px 0;
+  color: #b91c1c;
+  font-size: 14px;
+  font-weight: 700;
 }
 
 button {
+  width: 100%;
   border: 0;
   border-radius: 6px;
   padding: 13px 18px;
@@ -60,9 +101,13 @@ button:hover {
   background: #1d4ed8;
 }
 
+.dashboard button {
+  width: auto;
+}
+
 @media (max-width: 640px) {
-  .hero-panel {
-    padding: 32px 20px;
+  .panel {
+    padding: 28px 20px;
   }
 
   h1 {
